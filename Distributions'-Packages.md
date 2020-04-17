@@ -4,4 +4,10 @@ This page lists links for Pistol packages for various GNU/Linux Distributions. A
 
 https://aur.archlinux.org/packages/pistol-git/
 
+##### NixOS
+
+```
+nix-env -iA nixos.pistol
+```
+
 ##### Add your distro here!
